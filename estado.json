@@ -1,8 +1,6 @@
 {
-  "verificado": "2026-12-07T10:22:30+00:00",
-  "em_baixo": [
-    "serviço interno"
-  ],
+  "verificado": "2026-12-07T10:23:18+00:00",
+  "em_baixo": [],
   "sites": {
     "interno-895bc187a9": {
       "vivo": true,
@@ -65,8 +63,8 @@
       "nome": "serviço interno"
     },
     "interno-fb44d3495d": {
-      "vivo": false,
-      "detalhe": "erro 502 do servidor",
+      "vivo": true,
+      "detalhe": "200",
       "nome": "serviço interno"
     },
     "interno-6391a623b8": {
