@@ -1,0 +1,118 @@
+{
+  "verificado": "2026-12-07T10:22:30+00:00",
+  "em_baixo": [
+    "serviço interno"
+  ],
+  "sites": {
+    "interno-895bc187a9": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-4e88e885ae": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-c5723e14f1": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-a1fee2fdd6": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-053a3df66d": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-da530af5d8": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-d9420b4e46": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-a2740d6e9b": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-d0bd26af6e": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-03a9a64b1b": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-154f23513e": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-13241c6f76": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-fb44d3495d": {
+      "vivo": false,
+      "detalhe": "erro 502 do servidor",
+      "nome": "serviço interno"
+    },
+    "interno-6391a623b8": {
+      "vivo": true,
+      "detalhe": "404",
+      "nome": "serviço interno"
+    },
+    "interno-e7906916c1": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-2fc90107a3": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-a4145d274f": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-133edb137d": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-2354805012": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-e28c12117f": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-5430cf1ccb": {
+      "vivo": true,
+      "detalhe": "200",
+      "nome": "serviço interno"
+    },
+    "interno-1af4d05c42": {
+      "vivo": true,
+      "detalhe": "404",
+      "nome": "serviço interno"
+    }
+  }
+}
