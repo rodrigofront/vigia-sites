@@ -1,0 +1,42 @@
+name: Vigia dos sites
+
+# Corre de 5 em 5 minutos, FORA da VPS. Se a VPS morrer inteira, este alerta
+# continua a sair, que e a razao de existir deste repositorio.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:        # permite correr a mao pelo botao "Run workflow"
+
+permissions:
+  contents: write           # guardar o estado.json
+  issues: write             # segunda via de aviso, se o Telegram falhar
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sondar os sites
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          SITES: ${{ secrets.SITES }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 vigia.py
+
+      - name: Guardar o estado, se mudou
+        run: |
+          if [ -n "$(git status --porcelain estado.json)" ]; then
+            git config user.name "vigia"
+            git config user.email "vigia@users.noreply.github.com"
+            git add estado.json
+            # So a contagem: o nome dos sites nao vai para o git log publico.
+            git commit -m "estado: $(python3 -c "import json;b=json.load(open('estado.json'))['em_baixo'];print(f'{len(b)} em baixo' if b else 'tudo no ar')")"
+            git push
+          fi

@@ -1,0 +1,9 @@
+{
+  "_leia_me": "A lista a serio NAO vive aqui: vive no segredo SITES, em Settings > Secrets > Actions, com o mesmo formato da lista abaixo. Este repositorio e publico (para os Actions nao terem limite de minutos) e por isso nao guarda nem os enderecos nem a carteira de clientes de ninguem. Se o segredo nao estiver posto, a vigia corre com estes exemplos.",
+  "sites": [
+    {
+      "nome": "Exemplo",
+      "url": "https://example.com"
+    }
+  ]
+}
