@@ -1,6 +1,8 @@
 {
-  "verificado": "2026-12-15T15:38:51+00:00",
-  "em_baixo": [],
+  "verificado": "2026-12-16T07:28:34+00:00",
+  "em_baixo": [
+    "serviço interno"
+  ],
   "sites": {
     "interno-895bc187a9": {
       "vivo": true,
@@ -38,8 +40,8 @@
       "nome": "serviço interno"
     },
     "interno-a2740d6e9b": {
-      "vivo": true,
-      "detalhe": "200",
+      "vivo": false,
+      "detalhe": "nao responde (timed out)",
       "nome": "serviço interno"
     },
     "interno-d0bd26af6e": {
